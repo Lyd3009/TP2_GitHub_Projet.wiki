@@ -19,9 +19,12 @@
 [Description du fonctionnement global du module]
 
 ## Exemple de code
-`#Exemple de code`
+```
+#Exemple de code
+
+```
 
 ## Lien vers le code source
-[Lien vers le code source](url)
+[Lien vers le code source](Template-Module)
 
 
