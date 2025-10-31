@@ -10,7 +10,7 @@
 
 
 ##  Captures
-![alt](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/map.gif)
+![alt](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/map.png)
 
 ##  Résultats
 - 23 pays à deviner  
