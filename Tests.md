@@ -10,7 +10,7 @@
 | 4 | Coordonnées manquantes | Erreur de chargement CSV | ⚠️ |
 
 ##  Captures
-(Insérer ici une capture d’écran du jeu en cours d’exécution)
+![alt]("C:\Users\DELL\Downloads\map.png")
 
 ##  Résultats
 - 23 pays à deviner  
