@@ -9,9 +9,9 @@ Il permet de **positionner** et **afficher le nom d’un pays** sur la carte lor
 - **Rôle dans le projet :** Développement du module `Country`, création de la classe et gestion de l’affichage des pays sur la carte.
 
 ##  Composants / fichiers concernés
-- [x] **Fichier Python :** `country.py`  
-- [ ] **Ressources utilisées :** dépend du module principal (`map.gif`)  
-- [x] **Librairies Python utilisées :** `turtle`
+- Fichier Python :** `country.py`  
+- Ressources utilisées :** dépend du module principal (`map.gif`)  
+- Librairies Python utilisées :** `turtle`
 
 ##  Fonctionnement
 - La classe `Country` hérite de la classe `Turtle` (bibliothèque graphique standard de Python).  
