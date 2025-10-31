@@ -19,12 +19,31 @@ Le projet repose sur l’utilisation du module **turtle** pour l’affichage gra
 
 ---
 
+## Boîte d'information
+| **Projet** | Map Game |
+|-------------|-----------|
+| **Langage** | Python |
+| **Bibliothèques utilisées** | turtle, pandas |
+| **Fichiers principaux** | main.py, country.py, coordinates.csv, map.gif |
+| **Objectif** | Deviner les noms des pays arabes sur une carte interactive |
+| **Date de présentation** | 03/11/2025 |
+| **Groupe** | Groupe 1 |
+
+### Navigation rapide
+- [Accueil du projet](Home)
+- [Modules techniques](Categorie-Modules)
+- [Documentation](Documentation)
+- [Tests et validations](Tests)
+- [Bilan du projet](Bilan-du-projet)
+
+---
+
 ## Schéma du système
 Le schéma suivant illustre les principaux composants du projet et leurs interactions :
 
 ![Schéma du système](schema_systeme.png)
 
-*(Ajoutez ici une image nommée “schema_systeme.png” montrant le lien entre `main.py`, `country.py`, `coordinates.csv` et la carte `map.gif`.)*
+*(Ajoutez ici une image nommée `schema_systeme.png` montrant le lien entre `main.py`, `country.py`, `coordinates.csv` et la carte `map.gif`.)*
 
 ---
 
