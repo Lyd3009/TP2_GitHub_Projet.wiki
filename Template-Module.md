@@ -20,6 +20,6 @@
 
 ## Exemple de code
 ```python
-# Exemple de code
+# Exemple de code```
 
 ## Lien vers le code source
