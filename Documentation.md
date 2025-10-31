@@ -2,9 +2,9 @@
 
 
 ## Structure des fichiers
-- *main.py* → Fichier principal du jeu (boucle de jeu, interface graphique, saisie utilisateur)
-- *country.py* → Classe Country héritant de Turtle pour afficher le nom et la position du pays
-- *coordinates.csv* → Coordonnées (x, y) de chaque pays
+- [main.py](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/main.py) → Fichier principal du jeu (boucle de jeu, interface graphique, saisie utilisateur)
+- [country.py](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/country.py) → Classe Country héritant de Turtle pour afficher le nom et la position du pays
+- [coordinates.csv](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/coordinates.csv)→ Coordonnées (x, y) de chaque pays
 - [map.gif](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/map.gif) → Image de fond affichée comme carte
 
 
