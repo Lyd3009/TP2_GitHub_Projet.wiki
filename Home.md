@@ -41,7 +41,7 @@ Le projet repose sur l’utilisation du module **turtle** pour l’affichage gra
 ## Schéma du système
 Le schéma suivant illustre les principaux composants du projet et leurs interactions :
 
-![Schéma du système](schema_systeme.png)
+<img width="1356" height="2143" alt="schema_systeme" src="https://github.com/user-attachments/assets/9261651a-4229-4be2-b020-431801b627cd" />
 
 *(Ajoutez ici une image nommée `schema_systeme.png` montrant le lien entre `main.py`, `country.py`, `coordinates.csv` et la carte `map.gif`.)*
 
