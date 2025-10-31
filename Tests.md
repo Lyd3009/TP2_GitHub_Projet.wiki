@@ -1,5 +1,9 @@
 #  Tests et validations
 
+## Responsable
+- **Nom :** Asmaa
+- **Rôle dans le projet :** Documentations et Test.
+
 ##  Scénarios de test
 
 | Test | Description | Résultat attendu | Résultat obtenu |
