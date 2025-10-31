@@ -31,7 +31,7 @@ Le projet repose sur l’utilisation du module **turtle** pour l’affichage gra
 
 ### Navigation rapide
 - [Accueil du projet](Home)
-- [Modules techniques](Categorie-Modules)
+- [Modules techniques](Modules-techniques)
 - [Documentation](Documentation)
 - [Tests et validations](Tests)
 - [Bilan du projet](Bilan-du-projet)
