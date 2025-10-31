@@ -23,5 +23,6 @@ Il permet de **positionner** et **afficher le nom d’un pays** sur la carte lor
 
 ##  Lien vers le code source
 [Voir le code complet du module `Country` sur GitHub](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/country.py)
+[map.gif](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/map.gif)
 
 
