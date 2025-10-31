@@ -1,8 +1,5 @@
 # Map Game – Documentation technique
 
-[[TOC]]
-
-
 ## Présentation générale
 Ce projet, intitulé **Map Game**, est un jeu éducatif développé en Python.  
 Il permet à l’utilisateur de deviner les noms des pays sur une carte du monde arabe.  
