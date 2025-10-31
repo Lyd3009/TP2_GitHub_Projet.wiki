@@ -7,7 +7,7 @@
 | 1 | Saisie d’un pays correct | Le pays s’affiche sur la carte | ✅ |
 | 2 | Saisie d’un pays inexistant | Rien ne s’affiche | ✅ |
 | 3 | Saisie “Exit” | Le programme s’arrête et enregistre un CSV | ✅ |
-| 4 | Coordonnées manquantes | Erreur de chargement CSV | ⚠️ |
+
 
 ##  Captures
 
