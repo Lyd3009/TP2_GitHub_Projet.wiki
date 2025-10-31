@@ -2,7 +2,7 @@
 
 ## Responsable
 - **Nom :** Asmaa
-- **Rôle dans le projet :**Ajout de la documentations.
+- **Rôle dans le projet :** Ajout de la documentations.
 
 ## Structure des fichiers
 - [main.py](https://github.com/Lyd3009/TP2_GitHub_Projet/blob/main/main.py) → Fichier principal du jeu (boucle de jeu, interface graphique, saisie utilisateur)
