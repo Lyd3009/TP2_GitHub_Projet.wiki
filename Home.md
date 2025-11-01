@@ -55,4 +55,4 @@ Le schéma suivant illustre les principaux composants du projet et leurs interac
 
 ---
 
-**Catégorie :** [Documentation](Categorie-Documentation)
+**Catégorie :** [Documentation](Documentation)
